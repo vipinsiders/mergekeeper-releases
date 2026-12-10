@@ -3,21 +3,16 @@
     <channel>
         <title>Formula</title>
         <item>
-            <title>0.1.86</title>
-            <pubDate>Sun, 22 Nov 2026 01:33:33 +0000</pubDate>
-            <sparkle:version>186</sparkle:version>
-            <sparkle:shortVersionString>0.1.86</sparkle:shortVersionString>
+            <title>0.1.87</title>
+            <pubDate>Thu, 10 Dec 2026 17:33:30 +0000</pubDate>
+            <sparkle:version>187</sparkle:version>
+            <sparkle:shortVersionString>0.1.87</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Formula 0.1.86</h2><ul>
-<li>Ideas: a minute offline no longer throws away a cloud build that is still running (#166)</li>
-<li>Support: articles worth writing, bug reports for engineering, clinics at risk, subjects on the rise, and who on the team settled it before (#165)</li>
-<li>Support: promises set their own reminders, quiet customers get a check-in, handovers leave a note, and several customers reporting one thing become one fix (#164)</li>
-<li>Support: the co-pilot waits out a usage limit, and uses a second Claude account, instead of giving up on conversations (#163)</li>
-<li>Support: a second reader checks every drafted reply, loose facts are flagged, unsure looks try again, and customers are answered in their own language (#161)</li>
-<li>Support: a conversation that became an idea is linked to the idea's pull requests, so the customer is told when it ships (#162)</li>
+            <description><![CDATA[<h2>Formula 0.1.87</h2><ul>
+<li>Connecting a tool to Claude Code updates an old Claude first, and says why when it cannot (#170)</li>
 </ul>
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/vipinsiders/mergekeeper-releases/mac/Formula-0.1.86.dmg" length="49114986" type="application/octet-stream" sparkle:edSignature="ky5ZD1dq1FmjtGc/+IkoYKwKCgsSb5xyRPPgaqcmFFb7w+AeVNzE7JK/zg75serYoROuOvm4jWOA1rWtgEbeDQ=="/>
+            <enclosure url="https://raw.githubusercontent.com/vipinsiders/mergekeeper-releases/mac/Formula-0.1.87.dmg" length="49117804" type="application/octet-stream" sparkle:edSignature="aIkOJY2/TNU4CgPGhL4TO2Afyc3oclvcCdo1kA5IvYXhsm1dKqZx9/8lAVbhm7i7G9s/vezgrVflPwZJmQIfBA=="/>
         </item>
     </channel>
 </rss>
