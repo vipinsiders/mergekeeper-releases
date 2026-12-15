@@ -3,16 +3,16 @@
     <channel>
         <title>Formula</title>
         <item>
-            <title>0.1.87</title>
-            <pubDate>Thu, 10 Dec 2026 17:33:30 +0000</pubDate>
-            <sparkle:version>187</sparkle:version>
-            <sparkle:shortVersionString>0.1.87</sparkle:shortVersionString>
+            <title>0.1.88</title>
+            <pubDate>Tue, 15 Dec 2026 20:52:34 +0000</pubDate>
+            <sparkle:version>188</sparkle:version>
+            <sparkle:shortVersionString>0.1.88</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Formula 0.1.87</h2><ul>
-<li>Connecting a tool to Claude Code updates an old Claude first, and says why when it cannot (#170)</li>
+            <description><![CDATA[<h2>Formula 0.1.88</h2><ul>
+<li>Formula keeps Claude Code and Codex up to date at launch and daily, and logs failed tool sign-ins readably (#172)</li>
 </ul>
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/vipinsiders/mergekeeper-releases/mac/Formula-0.1.87.dmg" length="49117804" type="application/octet-stream" sparkle:edSignature="aIkOJY2/TNU4CgPGhL4TO2Afyc3oclvcCdo1kA5IvYXhsm1dKqZx9/8lAVbhm7i7G9s/vezgrVflPwZJmQIfBA=="/>
+            <enclosure url="https://raw.githubusercontent.com/vipinsiders/mergekeeper-releases/mac/Formula-0.1.88.dmg" length="49161593" type="application/octet-stream" sparkle:edSignature="U6S3s8dg4n7vdqfFFWSerdqwTZiS2nhwHhlHSCKdPEMvVrDt9o4gjaB3J3KNwrS172U4DXVJdzLp7+2oNWrxDg=="/>
         </item>
     </channel>
 </rss>
