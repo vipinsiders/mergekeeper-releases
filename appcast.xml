@@ -3,16 +3,16 @@
     <channel>
         <title>Formula</title>
         <item>
-            <title>0.1.89</title>
-            <pubDate>Tue, 15 Dec 2026 21:02:01 +0000</pubDate>
-            <sparkle:version>189</sparkle:version>
-            <sparkle:shortVersionString>0.1.89</sparkle:shortVersionString>
+            <title>0.1.90</title>
+            <pubDate>Thu, 17 Dec 2026 14:06:57 +0000</pubDate>
+            <sparkle:version>190</sparkle:version>
+            <sparkle:shortVersionString>0.1.90</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Formula 0.1.89</h2><ul>
-<li>Antigravity can be connected as an agent that fixes pull requests (#171)</li>
+            <description><![CDATA[<h2>Formula 0.1.90</h2><ul>
+<li>Formula stops breaking its own agents: idea copies stay runnable, tool updates wait for live agents, and a run that could not run anything is reported as a failure (#173)</li>
 </ul>
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/vipinsiders/mergekeeper-releases/mac/Formula-0.1.89.dmg" length="49203347" type="application/octet-stream" sparkle:edSignature="wBKI36XrR4NSbcw7LVRkmNuHoTFVtMWmcGyOGpf8EFBKMIUcJ9t/enmmoNwN0KX9HCgbY+7S/bXejI5Niw1VCw=="/>
+            <enclosure url="https://raw.githubusercontent.com/vipinsiders/mergekeeper-releases/mac/Formula-0.1.90.dmg" length="49243393" type="application/octet-stream" sparkle:edSignature="Ph+DGcPBq5h0/jy3ia2tRT0jqxBM3j65htg5tas8A4tqtLvhppY1+S+oa1eIQJUqqkPl0Bg8tnOU2mrqjABCBw=="/>
         </item>
     </channel>
 </rss>
