@@ -3,16 +3,16 @@
     <channel>
         <title>Formula</title>
         <item>
-            <title>0.1.90</title>
-            <pubDate>Thu, 17 Dec 2026 14:06:57 +0000</pubDate>
-            <sparkle:version>190</sparkle:version>
-            <sparkle:shortVersionString>0.1.90</sparkle:shortVersionString>
+            <title>0.1.91</title>
+            <pubDate>Fri, 18 Dec 2026 18:18:56 +0000</pubDate>
+            <sparkle:version>191</sparkle:version>
+            <sparkle:shortVersionString>0.1.91</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Formula 0.1.90</h2><ul>
-<li>Formula stops breaking its own agents: idea copies stay runnable, tool updates wait for live agents, and a run that could not run anything is reported as a failure (#173)</li>
+            <description><![CDATA[<h2>Formula 0.1.91</h2><ul>
+<li>Formula restores execute bits on every launch and stops offering to restore the command runner (#174)</li>
 </ul>
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/vipinsiders/mergekeeper-releases/mac/Formula-0.1.90.dmg" length="49243393" type="application/octet-stream" sparkle:edSignature="Ph+DGcPBq5h0/jy3ia2tRT0jqxBM3j65htg5tas8A4tqtLvhppY1+S+oa1eIQJUqqkPl0Bg8tnOU2mrqjABCBw=="/>
+            <enclosure url="https://raw.githubusercontent.com/vipinsiders/mergekeeper-releases/mac/Formula-0.1.91.dmg" length="49268313" type="application/octet-stream" sparkle:edSignature="P4y9GY6HNKtXP7hsko7NcmyC9djBiYyn5phH2TvxsvpzoqPFsB4mHX0uiK3ZQjSycNJx6E9GORuU4O21lUcEBA=="/>
         </item>
     </channel>
 </rss>
